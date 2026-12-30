@@ -16,7 +16,7 @@
 - **SAR-Foundation**: a complex-valued Vision Transformer for radar imagery. IndiaAI PreSummit, 2026
 - **Tri-CSWANet**: selected from national submissions. IndoML, 2025
 
-IIT Kharagpur, B.Tech 2026
+IIT Kharagpur, Class of 2026
 
 [Website](https://aashutoshh01.github.io/MoonScarSnow/) · [OpenReview](https://openreview.net/profile?id=~Aashutosh_Joshi1) · [Hugging Face](https://huggingface.co/MoonscarSnow) · [LinkedIn](https://www.linkedin.com/in/aashutoshjoshi01) · [X](https://x.com/aashutoshh_01) · [Email](mailto:aashutoshjoshi01@gmail.com)
 
