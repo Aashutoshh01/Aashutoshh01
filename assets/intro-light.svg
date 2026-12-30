@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 560" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#1f2328">
+<g font-size="62" font-weight="700" letter-spacing="-2"><text x="0" y="62">I make neural networks</text><text x="0" y="132">keep what matters</text><text x="0" y="202" fill="#59636e">and lose the rest.</text></g>
+<path d="M0 250h408" stroke="#d1d9e0" stroke-width="2"/><text x="-2" y="322" font-size="68" font-weight="700" letter-spacing="-3">43%</text><g font-size="21" fill="#59636e"><text x="0" y="356">smaller voice-cloning decoder,</text><text x="0" y="383">quality score 3.09 against 3.13</text></g>
+<path d="M438 250h408" stroke="#d1d9e0" stroke-width="2"/><text x="436" y="322" font-size="68" font-weight="700" letter-spacing="-3">3.7×</text><g font-size="21" fill="#59636e"><text x="438" y="356">faster streaming speech on CPU,</text><text x="438" y="383">from 0.35× to 1.30× real time</text></g>
+<path d="M0 410h408" stroke="#d1d9e0" stroke-width="2"/><text x="-2" y="482" font-size="68" font-weight="700" letter-spacing="-3">45%</text><g font-size="21" fill="#59636e"><text x="0" y="516">lower latency in a</text><text x="0" y="543">pronunciation-scoring pipeline</text></g>
+<path d="M438 410h408" stroke="#d1d9e0" stroke-width="2"/><text x="436" y="482" font-size="68" font-weight="700" letter-spacing="-3">1.25B</text><g font-size="21" fill="#59636e"><text x="438" y="516">parameter language model, rebuilt</text><text x="438" y="543">from its released weights</text></g>
+</svg>
